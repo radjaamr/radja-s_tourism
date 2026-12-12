@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#183b33" />
+    <meta
+      name="description"
+      content="Panduan wisata empat daerah Indonesia. Temukan destinasi, kebudayaan, dan hotel, lalu coba simulasi pemesanan kamar."
+    />
+    <title>Indonesian Tourism</title>
+    <link href="assets/style.css" rel="stylesheet" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <script defer src="content.js"></script>
+    <script defer src="hotels.js"></script>
+    <script defer src="photos.js"></script>
+    <script defer src="booking.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Lewati ke konten</a>
+    <header class="site-head">
+      <div class="head-inner">
+        <a
+          class="brand"
+          href="#beranda"
+          aria-label="Indonesian Tourism, beranda"
+          ><img src="assets/mark.svg" alt="" width="38" height="38" />Indonesian
+          <i>Tourism</i></a
+        >
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="#beranda">Beranda</a><a href="#kebudayaan">Kebudayaan</a
+          ><a href="#destinasi">Destinasi</a><a href="#hotel">Hotel</a>
+        </nav>
+        <a class="orders-link" href="#pesanan"
+          ><svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <rect x="4" y="7" width="16" height="14" rx="2" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2M8 11v6m8-6v6" /></svg
+          >Pesanan Saya</a
+        >
+        <button
+          type="button"
+          id="toggle-nav"
+          aria-label="Buka menu"
+          aria-controls="nav"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer>
+      <a class="brand" href="#beranda"
+        ><img src="assets/mark.svg" alt="" width="30" height="30" />Indonesian
+        <i>Tourism</i></a
+      ><span>Panduan perjalanan Indonesia</span
+      ><a href="#kredit">Sumber &amp; kredit foto</a>
+    </footer>
+    <noscript
+      >Aktifkan JavaScript untuk menjelajahi destinasi dan menggunakan simulasi
+      pemesanan.</noscript
+    >
+  </body>
+</html>
